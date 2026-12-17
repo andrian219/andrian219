@@ -10,6 +10,7 @@
 
 **Featured Projects:**
 - **[Echo](https://github.com/andrian219/Echo)** — An Android music player application with a Spotify-style interface, songs from YouTube Music, and an Indonesian-language interface. [Download the latest APK release](https://github.com/andrian219/Echo/releases/latest/download/app-dev-arm64-v8a-benchmark.apk)
+- **[RedClip](https://github.com/andrian219/RedClip)** — An Android video application with a YouTube-style interface, no advertisements, account sign-in, and an Indonesian-language interface. [Download the latest APK release](https://github.com/andrian219/RedClip/releases/latest)
 - **[Bubble](https://github.com/andrian219/Bubble)** — A manga translation application that runs in the browser and on Android devices using the user's own API key. [Application address](https://bubble.riellabs.web.id)
 
 ---
