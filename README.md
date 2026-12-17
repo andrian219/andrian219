@@ -8,10 +8,9 @@
 
 ---
 
-**Proyek:**
-- **[PDFCrate](https://github.com/andrian219/PDFCrate)** — Alat PDF gratis yang berjalan sepenuhnya di peramban.
-- **RielTL Android** — Versi aplikasi Android native dari RielTL.
-- **[SiapUjian](https://github.com/andrian219/SiapUjian)** — Aplikasi ujian sekolah daring gratis untuk guru.
+**Proyek Unggulan:**
+- **[Echo](https://github.com/andrian219/Echo)** — Aplikasi pemutar musik Android dengan tampilan bergaya Spotify, lagu dari YouTube Music, dan antarmuka Bahasa Indonesia. [Unduh APK rilis terbaru](https://github.com/andrian219/Echo/releases/latest/download/app-dev-arm64-v8a-benchmark.apk)
+- **[Bubble](https://github.com/andrian219/Bubble)** — Aplikasi penerjemah manga yang berjalan di peramban dan perangkat Android dengan kunci API milik pengguna. [Alamat penggunaan](https://bubble.riellabs.web.id)
 
 ---
 
