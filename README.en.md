@@ -1,21 +1,21 @@
 <p align="center"><a href="README.md">Bahasa Indonesia</a> | <a href="README.en.md">English</a></p>
 
-### Hi, I'm Riel (`andrian219`)
+### Profile of Riel (`andrian219`)
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=00D4FF&center=true&vCenter=true&width=700&height=45&lines=Every+expert+was+once+a+beginner)
 
-<p align="justify">I am currently learning programming and developing Android applications along with simple web projects.</p>
+<p align="justify">I am currently studying programming and developing Android applications and simple web projects.</p>
 
 ---
 
 **Projects:**
-- **[PDFCrate](https://github.com/andrian219/PDFCrate)** — Free PDF tools that run entirely in your browser.
+- **[PDFCrate](https://github.com/andrian219/PDFCrate)** — Free PDF tools that run entirely in the browser.
 - **RielTL Android** — Native Android application version of RielTL.
-- **[SiapUjian](https://github.com/andrian219/SiapUjian)** — Free online school exam application for teachers.
+- **[SiapUjian](https://github.com/andrian219/SiapUjian)** — Free online school examination application for teachers.
 
 ---
 
-### Currently Learning
+### Technologies Currently Being Studied
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
