@@ -1,17 +1,17 @@
 <p align="center"><a href="README.md">Bahasa Indonesia</a> | <a href="README.en.md">English</a></p>
 
-### Halo, saya Riel (`andrian219`)
+### Profil Riel (`andrian219`)
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=00D4FF&center=true&vCenter=true&width=700&height=45&lines=Every+expert+was+once+a+beginner)
 
-<p align="justify">Saat ini saya sedang mempelajari pemrograman dan mengembangkan aplikasi Android serta proyek web sederhana.</p>
+<p align="justify">Saat ini saya sedang mempelajari pemrograman serta mengembangkan aplikasi Android dan proyek web sederhana.</p>
 
 ---
 
 **Proyek:**
 - **[PDFCrate](https://github.com/andrian219/PDFCrate)** — Alat PDF gratis yang berjalan sepenuhnya di peramban.
 - **RielTL Android** — Versi aplikasi Android native dari RielTL.
-- **[SiapUjian](https://github.com/andrian219/SiapUjian)** — Aplikasi ujian sekolah online gratis untuk guru.
+- **[SiapUjian](https://github.com/andrian219/SiapUjian)** — Aplikasi ujian sekolah daring gratis untuk guru.
 
 ---
 
