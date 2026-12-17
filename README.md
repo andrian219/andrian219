@@ -10,6 +10,7 @@
 
 **Proyek Unggulan:**
 - **[Echo](https://github.com/andrian219/Echo)** — Aplikasi pemutar musik Android dengan tampilan bergaya Spotify, lagu dari YouTube Music, dan antarmuka Bahasa Indonesia. [Unduh APK rilis terbaru](https://github.com/andrian219/Echo/releases/latest/download/app-dev-arm64-v8a-benchmark.apk)
+- **[RedClip](https://github.com/andrian219/RedClip)** — Aplikasi video Android dengan tampilan bergaya YouTube, tanpa iklan, login akun, dan antarmuka Bahasa Indonesia. [Unduh APK rilis terbaru](https://github.com/andrian219/RedClip/releases/latest)
 - **[Bubble](https://github.com/andrian219/Bubble)** — Aplikasi penerjemah manga yang berjalan di peramban dan perangkat Android dengan kunci API milik pengguna. [Alamat penggunaan](https://bubble.riellabs.web.id)
 
 ---
