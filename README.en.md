@@ -8,10 +8,9 @@
 
 ---
 
-**Projects:**
-- **[PDFCrate](https://github.com/andrian219/PDFCrate)** — Free PDF tools that run entirely in the browser.
-- **RielTL Android** — Native Android application version of RielTL.
-- **[SiapUjian](https://github.com/andrian219/SiapUjian)** — Free online school examination application for teachers.
+**Featured Projects:**
+- **[Echo](https://github.com/andrian219/Echo)** — An Android music player application with a Spotify-style interface, songs from YouTube Music, and an Indonesian-language interface. [Download the latest APK release](https://github.com/andrian219/Echo/releases/latest/download/app-dev-arm64-v8a-benchmark.apk)
+- **[Bubble](https://github.com/andrian219/Bubble)** — A manga translation application that runs in the browser and on Android devices using the user's own API key. [Application address](https://bubble.riellabs.web.id)
 
 ---
 
