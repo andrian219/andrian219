@@ -1,21 +1,23 @@
+<p align="center"><a href="README.md">English</a> | <a href="README.id.md">Bahasa Indonesia</a></p>
+
 <p align="center"><a href="README.md">Bahasa Indonesia</a> | <a href="README.en.md">English</a></p>
 
-### Profil Riel (`andrian219`)
+### Profile of Riel (`andrian219`)
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=00D4FF&center=true&vCenter=true&width=700&height=45&lines=Every+expert+was+once+a+beginner)
 
-<p align="justify">Saat ini saya sedang mempelajari pemrograman serta mengembangkan aplikasi Android dan proyek web sederhana.</p>
+<p align="justify">I am currently studying programming and developing Android applications and simple web projects.</p>
 
 ---
 
-**Proyek Unggulan:**
-- **[Echo](https://github.com/andrian219/Echo)** — Aplikasi pemutar musik Android dengan tampilan bergaya Spotify, lagu dari YouTube Music, dan antarmuka Bahasa Indonesia. [Unduh APK rilis terbaru](https://github.com/andrian219/Echo/releases/latest/download/app-dev-arm64-v8a-benchmark.apk)
-- **[RedClip](https://github.com/andrian219/RedClip)** — Aplikasi video Android dengan tampilan bergaya YouTube, tanpa iklan, login akun, dan antarmuka Bahasa Indonesia. [Unduh APK rilis terbaru](https://github.com/andrian219/RedClip/releases/latest)
-- **[Bubble](https://github.com/andrian219/Bubble)** — Aplikasi penerjemah manga yang berjalan di peramban dan perangkat Android dengan kunci API milik pengguna. [Alamat penggunaan](https://bubble.riellabs.web.id)
+**Featured Projects:**
+- **[Echo](https://github.com/andrian219/Echo)** — An Android music player application with a Spotify-style interface, songs from YouTube Music, and an Indonesian-language interface. [Download the latest APK release](https://github.com/andrian219/Echo/releases/latest/download/app-dev-arm64-v8a-benchmark.apk)
+- **[RedClip](https://github.com/andrian219/RedClip)** — An Android video application with a YouTube-style interface, no advertisements, account sign-in, and an Indonesian-language interface. [Download the latest APK release](https://github.com/andrian219/RedClip/releases/latest)
+- **[Bubble](https://github.com/andrian219/Bubble)** — A manga translation application that runs in the browser and on Android devices using the user's own API key. [Application address](https://bubble.riellabs.web.id)
 
 ---
 
-### Teknologi yang Dipelajari
+### Technologies Currently Being Studied
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -26,6 +28,6 @@
 
 ---
 
-![Statistik GitHub](https://github-readme-stats.vercel.app/api?username=andrian219&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=andrian219&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Most Used Languages](most-used-languages.svg)
