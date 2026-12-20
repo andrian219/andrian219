@@ -1,7 +1,5 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.id.md">Bahasa Indonesia</a></p>
 
-<p align="center"><a href="README.md">Bahasa Indonesia</a> | <a href="README.en.md">English</a></p>
-
 ### Profil Riel (`andrian219`)
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=00D4FF&center=true&vCenter=true&width=700&height=45&lines=Every+expert+was+once+a+beginner)
